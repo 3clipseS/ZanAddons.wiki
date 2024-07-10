@@ -4,4 +4,4 @@
 * [VaultSpell](https://github.com/3clipseS/ZanAddons/wiki/VaultSpell)
 
 ### Targeted Spells:
-* ItemEditSpell
+* [ItemEditSpell](https://github.com/3clipseS/ZanAddons/wiki/ItemEditSpell)

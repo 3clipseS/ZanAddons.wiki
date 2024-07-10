@@ -13,7 +13,7 @@ Vault spell allows players to open up personal vaults and store items. Vault spe
 | `vault-size` | Size of the vault | Can either be SIZE_9, SIZE_18, SIZE_27, SIZE_36, SIZE_45, SIZE_54  | SIZE_9 | `false` |
 | `title` | Display name of the vault | String | "Window Title " + spellName" | `true` |
 | `override-items` | Replaces existing items in the vault with defined formatted items. See below for formatting | String List | | `false` |
-| `shared-vault` | Indicates whether or not the vault items will be shared amongst players who cast the spell | Boolean | false | `true` |
+| `vault-id` | Custom name for the. Players opening a vault with the same vault-id will open the same vault | String | null | `true` |
 
 ## Item Formatting:
 
